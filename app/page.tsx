@@ -10,12 +10,23 @@ export default function Page() {
   }, [])
 
   return (
-    <main className="min-h-screen bg-gradient-to-b from-background to-muted/30 overflow-x-hidden">
+    <main className="min-h-screen bg-gradient-to-b from-background via-secondary/20 to-muted/40 overflow-x-hidden">
       {/* Atmospheric background elements */}
       <div className="fixed inset-0 overflow-hidden pointer-events-none">
-        <div className="absolute -top-40 -left-40 w-80 h-80 rounded-full bg-accent/5 blur-3xl"></div>
-        <div className="absolute -bottom-32 -right-32 w-96 h-96 rounded-full bg-primary/5 blur-3xl"></div>
-        <div className="absolute top-1/3 left-1/2 w-64 h-64 rounded-full bg-secondary/10 blur-2xl animate-pulse"></div>
+        <div className="absolute -top-40 -left-40 w-80 h-80 rounded-full bg-accent/8 blur-3xl"></div>
+        <div className="absolute -bottom-32 -right-32 w-96 h-96 rounded-full bg-primary/8 blur-3xl"></div>
+        <div className="absolute top-1/3 left-1/2 w-64 h-64 rounded-full bg-secondary/15 blur-2xl animate-pulse"></div>
+      </div>
+
+      {/* Floating hearts */}
+      <div className="fixed inset-0 overflow-hidden pointer-events-none">
+        <div className="absolute top-10 left-10 text-3xl opacity-20 animate-pulse">♥️</div>
+        <div className="absolute top-32 right-12 text-2xl opacity-30" style={{ animation: 'float 6s ease-in infinite' }}>♥️</div>
+        <div className="absolute bottom-40 left-20 text-2xl opacity-25" style={{ animation: 'float 8s ease-in infinite 2s' }}>♥️</div>
+        <div className="absolute bottom-20 right-32 text-3xl opacity-20" style={{ animation: 'float 7s ease-in infinite 1s' }}>♥️</div>
+        <div className="absolute top-1/2 right-10 text-2xl opacity-15" style={{ animation: 'float 9s ease-in infinite 3s' }}>♥️</div>
+        <div className="absolute top-1/3 left-1/4 text-xl opacity-20">💗</div>
+        <div className="absolute bottom-1/3 right-1/4 text-xl opacity-15">💗</div>
       </div>
 
       {/* Main content */}
@@ -25,9 +36,13 @@ export default function Page() {
         }`}>
           {/* Subtle opening line */}
           <div className="text-center mb-12">
-            <p className="text-sm md:text-base text-muted-foreground uppercase tracking-widest mb-4">
-              Untuk seseorang istimewa
-            </p>
+            <div className="flex justify-center gap-3 mb-4">
+              <span className="text-2xl animate-pulse">♥️</span>
+              <p className="text-sm md:text-base text-muted-foreground uppercase tracking-widest">
+                Untuk seseorang istimewa
+              </p>
+              <span className="text-2xl animate-pulse">♥️</span>
+            </div>
             <div className="flex items-center justify-center gap-4 mb-8">
               <div className="h-px w-8 bg-gradient-to-r from-transparent to-primary/50"></div>
               <h1 className="text-5xl md:text-6xl font-light text-primary italic">Haii kamu…</h1>
@@ -38,7 +53,8 @@ export default function Page() {
           {/* Main message card */}
           <div className="bg-card/60 backdrop-blur-lg rounded-2xl shadow-lg p-8 md:p-12 border border-border/40 mb-8">
             {/* Section 1: Gratitude */}
-            <div className="space-y-6 mb-10 pb-8 border-b border-border/20">
+            <div className="space-y-6 mb-10 pb-8 border-b border-border/20 relative">
+              <div className="absolute right-0 top-0 text-2xl opacity-30">💗</div>
               <p className="text-lg md:text-xl text-foreground leading-relaxed font-light">
                 Makasii ya udah hadir di hidup mas. Jujur, mas bener-bener bersyukur bisa kenal sama kamu. Makasii karena selama ini kamu mau nemenin mas, nemenin hari-hari mas, bahkan di saat mas lagi nggak baik-baik aja.
               </p>
@@ -49,19 +65,24 @@ export default function Page() {
             </div>
 
             {/* Section 2: English quote */}
-            <div className="text-center py-8 mb-10">
+            <div className="text-center py-8 mb-10 relative">
+              <div className="absolute left-0 top-1/2 text-xl opacity-25">💕</div>
+              <div className="absolute right-0 top-1/2 text-xl opacity-25">💕</div>
               <p className="text-xl md:text-2xl font-light italic text-primary leading-relaxed">
                 "i am really grateful to have met someone like you, and the truth is… being with you makes me happy."
               </p>
-              <div className="flex justify-center mt-6 gap-2">
+              <div className="flex justify-center mt-6 gap-3">
+                <span className="text-lg opacity-40">♥️</span>
                 <div className="w-1 h-1 rounded-full bg-accent"></div>
                 <div className="w-1 h-1 rounded-full bg-primary"></div>
                 <div className="w-1 h-1 rounded-full bg-accent"></div>
+                <span className="text-lg opacity-40">♥️</span>
               </div>
             </div>
 
             {/* Section 3: Regret - sadder tone */}
-            <div className="space-y-6 mb-10 pb-8 border-b border-border/20">
+            <div className="space-y-6 mb-10 pb-8 border-b border-border/20 relative">
+              <div className="absolute right-0 top-2 text-2xl opacity-20">💔</div>
               <div className="relative">
                 <div className="absolute -left-4 top-0 w-1 h-full bg-gradient-to-b from-primary/40 to-transparent rounded-full"></div>
                 <p className="text-lg md:text-xl text-foreground leading-relaxed font-light pl-4">
@@ -75,44 +96,49 @@ export default function Page() {
             </div>
 
             {/* Section 4: Hope - highlighted softly */}
-            <div className="bg-gradient-to-r from-primary/8 via-accent/5 to-primary/8 rounded-xl p-8 mb-10 border border-primary/15">
+            <div className="bg-gradient-to-r from-primary/12 via-accent/8 to-primary/12 rounded-xl p-8 mb-10 border border-primary/20 relative">
+              <div className="absolute top-4 left-6 text-2xl opacity-30">♥️</div>
+              <div className="absolute bottom-4 right-6 text-2xl opacity-30">♥️</div>
               <p className="text-lg md:text-xl text-primary font-light text-center leading-relaxed">
                 Dan kalau seandainya… seandainya… kamu mau ngasih mas satu kesempatan lagi, mas yakin mas bakal jadi orang paling bahagia di dunia.
               </p>
             </div>
 
             {/* Section 5: Closing */}
-            <div className="space-y-4">
+            <div className="space-y-4 relative">
+              <div className="absolute left-0 top-0 text-xl opacity-25">💗</div>
               <p className="text-lg md:text-xl text-foreground leading-relaxed font-light">
                 Mas selalu ada di sini buat kamu. Selalu. Tolong jaga diri kamu baik-baik, dan semoga kamu selalu bahagia🫶🏻🖤
               </p>
             </div>
           </div>
 
-          {/* Bottom decoration - subtle */}
-          <div className="flex justify-center items-center gap-8 pt-8">
-            <div className="h-px w-12 bg-gradient-to-r from-transparent to-muted"></div>
-            <div className="text-2xl opacity-60">🫶🏻</div>
-            <div className="h-px w-12 bg-gradient-to-l from-transparent to-muted"></div>
+          {/* Bottom decoration - with hearts */}
+          <div className="flex justify-center items-center gap-6 pt-12">
+            <span className="text-2xl opacity-50">♥️</span>
+            <span className="text-2xl opacity-40">💗</span>
+            <div className="text-3xl opacity-60">🫶🏻</div>
+            <span className="text-2xl opacity-40">💗</span>
+            <span className="text-2xl opacity-50">♥️</span>
           </div>
         </div>
       </div>
 
-      {/* Floating hearts animation */}
+      {/* Animations */}
       <style>{`
         @keyframes float {
-          0%, 100% {
-            transform: translateY(0px) translateX(0px);
+          0% {
+            transform: translateY(0) translateX(0);
             opacity: 0;
           }
-          10% {
-            opacity: 1;
+          5% {
+            opacity: 0.4;
           }
-          90% {
-            opacity: 1;
+          85% {
+            opacity: 0.4;
           }
           100% {
-            transform: translateY(-100vh) translateX(100px);
+            transform: translateY(-120vh) translateX(80px);
             opacity: 0;
           }
         }
@@ -122,7 +148,7 @@ export default function Page() {
             opacity: 0.3;
           }
           50% {
-            opacity: 0.6;
+            opacity: 0.7;
           }
         }
       `}</style>
