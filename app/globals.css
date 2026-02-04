@@ -14,39 +14,39 @@ body {
 
 @layer base {
   :root {
-    --background: 350 25% 97%;
-    --foreground: 350 20% 20%;
-    --card: 0 0% 100%;
-    --card-foreground: 350 20% 20%;
-    --popover: 0 0% 100%;
-    --popover-foreground: 350 20% 20%;
-    --primary: 350 70% 55%;
+    --background: 220 30% 92%;
+    --foreground: 220 15% 28%;
+    --card: 0 0% 97%;
+    --card-foreground: 220 15% 28%;
+    --popover: 0 0% 99%;
+    --popover-foreground: 220 15% 28%;
+    --primary: 220 30% 48%;
     --primary-foreground: 0 0% 98%;
-    --secondary: 350 30% 90%;
-    --secondary-foreground: 350 20% 20%;
-    --muted: 350 20% 85%;
-    --muted-foreground: 350 15% 50%;
-    --accent: 350 70% 55%;
+    --secondary: 270 22% 80%;
+    --secondary-foreground: 220 15% 28%;
+    --muted: 220 18% 72%;
+    --muted-foreground: 220 15% 48%;
+    --accent: 250 35% 58%;
     --accent-foreground: 0 0% 98%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
-    --border: 350 25% 90%;
-    --input: 350 20% 92%;
-    --ring: 350 70% 55%;
-    --chart-1: 350 70% 55%;
-    --chart-2: 350 50% 65%;
-    --chart-3: 350 30% 80%;
-    --chart-4: 0 0% 60%;
-    --chart-5: 0 0% 75%;
-    --radius: 1.5rem;
-    --sidebar-background: 350 25% 97%;
-    --sidebar-foreground: 350 20% 20%;
-    --sidebar-primary: 350 70% 55%;
+    --border: 220 28% 88%;
+    --input: 220 22% 93%;
+    --ring: 220 30% 50%;
+    --chart-1: 220 30% 48%;
+    --chart-2: 270 22% 68%;
+    --chart-3: 220 18% 75%;
+    --chart-4: 0 0% 68%;
+    --chart-5: 0 0% 82%;
+    --radius: 1.2rem;
+    --sidebar-background: 220 30% 92%;
+    --sidebar-foreground: 220 15% 28%;
+    --sidebar-primary: 220 30% 48%;
     --sidebar-primary-foreground: 0 0% 98%;
-    --sidebar-accent: 350 30% 85%;
-    --sidebar-accent-foreground: 350 20% 20%;
-    --sidebar-border: 350 25% 88%;
-    --sidebar-ring: 350 70% 55%;
+    --sidebar-accent: 270 22% 80%;
+    --sidebar-accent-foreground: 220 15% 28%;
+    --sidebar-border: 220 28% 86%;
+    --sidebar-ring: 220 30% 50%;
   }
   .dark {
     --background: 0 0% 3.9%;
