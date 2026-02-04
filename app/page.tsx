@@ -51,8 +51,8 @@ export default function Page() {
           </div>
 
           {/* Photo gallery section */}
-          <div className="mb-12 px-2">
-            <div className="relative group">
+          <div className="mb-12 flex justify-center px-2">
+            <div className="relative group max-w-sm">
               <div className="absolute inset-0 bg-gradient-to-r from-primary/20 to-accent/20 rounded-2xl blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               <img
                 src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Screenshot_2026-02-01-20-49-40-64_c1ebbaff44ba152fb7f7c2e1f7129fd1-GfUkJOAdeaTiksG0Qc5nOnfRFDUsk9.jpg"
