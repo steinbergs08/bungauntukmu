@@ -1,9 +1,12 @@
 'use client'
 
 import { useEffect, useState } from 'react'
+import { FlowerViewer } from '@/components/flower-viewer'
 
 export default function Page() {
   const [showContent, setShowContent] = useState(false)
+  const [show3D, setShow3D] = useState(false)
+  const [modelPath, setModelPath] = useState('')
 
   useEffect(() => {
     setShowContent(true)
@@ -126,8 +129,21 @@ export default function Page() {
             </div>
           </div>
 
+          {/* Flower button section */}
+          <div className="flex justify-center pt-12 pb-8">
+            <button
+              onClick={() => {
+                setModelPath('/flower.glb')
+                setShow3D(true)
+              }}
+              className="px-8 py-4 bg-gradient-to-r from-primary to-accent text-primary-foreground rounded-full font-light text-lg hover:shadow-lg hover:shadow-primary/50 transition-all duration-300 transform hover:scale-105 border border-primary/30"
+            >
+              🌸 Ini bunga untuk kamu
+            </button>
+          </div>
+
           {/* Bottom decoration - with hearts */}
-          <div className="flex justify-center items-center gap-6 pt-12">
+          <div className="flex justify-center items-center gap-6 pt-6">
             <span className="text-2xl opacity-50">♥️</span>
             <span className="text-2xl opacity-40">💗</span>
             <div className="text-3xl opacity-60">🫶🏻</div>
@@ -136,6 +152,13 @@ export default function Page() {
           </div>
         </div>
       </div>
+
+      {/* Flower 3D Viewer Modal */}
+      <FlowerViewer 
+        modelPath={modelPath}
+        isOpen={show3D}
+        onClose={() => setShow3D(false)}
+      />
 
       {/* Animations */}
       <style>{`
