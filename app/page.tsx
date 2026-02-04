@@ -71,13 +71,13 @@ export default function Page() {
               {/* Hope section */}
               <div className="bg-gradient-to-r from-primary/10 to-accent/10 rounded-2xl p-6 border border-primary/30">
                 <p className="text-lg md:text-xl text-primary font-semibold text-center leading-relaxed">
-                  Dan kalau seandainya… cuma seandainya… kamu mau ngasih mas satu kesempatan lagi, mas yakin mas bakal jadi orang paling bahagia di dunia.
+                  Dan kalau seandainya… seandainya… kamu mau ngasih mas satu kesempatan lagi, mas yakin mas bakal jadi orang paling bahagia di dunia.
                 </p>
               </div>
 
               {/* Final message */}
               <p className="text-lg md:text-xl text-foreground leading-relaxed">
-                Mas selalu ada di sini buat kamu. Selalu. Tolong jaga diri kamu baik-baik, dan semoga kamu selalu bahagia 🫶🏻🖤
+                Mas selalu ada di sini buat kamu. Selalu. Tolong jaga diri kamu baik-baik, dan semoga kamu selalu bahagia🫶🏻🖤
               </p>
             </div>
 
