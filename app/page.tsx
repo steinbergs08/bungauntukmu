@@ -55,7 +55,7 @@ export default function Page() {
             <div className="relative group">
               <div className="absolute inset-0 bg-gradient-to-r from-primary/20 to-accent/20 rounded-2xl blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               <img
-                src="/images/screenshot-2026-02-01-20-49-40-64-c1ebbaff44ba152fb7f7c2e1f7129fd1.jpg"
+                src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Screenshot_2026-02-01-20-49-40-64_c1ebbaff44ba152fb7f7c2e1f7129fd1-GfUkJOAdeaTiksG0Qc5nOnfRFDUsk9.jpg"
                 alt="Precious memories together"
                 className="relative w-full rounded-2xl shadow-lg border border-border/40 object-cover"
               />
