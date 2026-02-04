@@ -50,6 +50,19 @@ export default function Page() {
             </div>
           </div>
 
+          {/* Photo gallery section */}
+          <div className="mb-12 px-2">
+            <div className="relative group">
+              <div className="absolute inset-0 bg-gradient-to-r from-primary/20 to-accent/20 rounded-2xl blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <img
+                src="/images/screenshot-2026-02-01-20-49-40-64-c1ebbaff44ba152fb7f7c2e1f7129fd1.jpg"
+                alt="Precious memories together"
+                className="relative w-full rounded-2xl shadow-lg border border-border/40 object-cover"
+              />
+              <div className="absolute inset-0 rounded-2xl bg-gradient-to-t from-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+            </div>
+          </div>
+
           {/* Main message card */}
           <div className="bg-card/60 backdrop-blur-lg rounded-2xl shadow-lg p-8 md:p-12 border border-border/40 mb-8">
             {/* Section 1: Gratitude */}
